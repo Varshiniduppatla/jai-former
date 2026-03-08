@@ -1,0 +1,87 @@
+[11:23 am, 08/03/2026] Sonia🤭: body{
+font-family: Arial;
+text-align:center;
+background:#f2f2f2;
+}
+
+input{
+display:block;
+margin:10px auto;
+padding:8px;
+width:200px;
+}
+
+button{
+padding:10px;
+margin:5px;
+background:green;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:darkgreen;
+}
+
+.product{
+border:1px solid grey;
+margin:10px;
+padding:10px;
+background:white;
+}
+
+.hidden{
+display:none;
+}
+[11:23 am, 08/03/2026] Sonia🤭: function login(){
+
+document.getElementById("loginPage").style.display="none";
+document.getElementById("rolePage").style.display="block";
+
+}
+
+
+function showBuyer(){
+
+hideAll();
+document.getElementById("buyerPage").style.display="block";
+
+}
+
+function showSeller(){
+
+hideAll();
+document.getElementById("sellerPage").style.display="block";
+
+}
+
+function showTransport(){
+
+hideAll();
+document.getElementById("transportPage").style.display="block";
+
+}
+
+function hideAll(){
+
+document.getElementById("buyerPage").style.display="none";
+document.getElementById("sellerPage").style.display="none";
+document.getElementById("transportPage").style.display="none";
+
+}
+
+
+function buy(){
+
+alert("Order placed successfully!");
+
+}
+
+function sell(){
+
+alert("Product uploaded!");
+
+}
+
+functi…
